@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Finanzas</title>
+    <style>
+        body { background-color: #d4edda; font-family: Arial, sans-serif; text-align: center; padding: 20px; }
+        h1 { color: green; }
+        .btn { display: block; margin: 10px auto; padding: 10px 20px; border-radius: 8px; border: 2px solid green; background: white; cursor: pointer; width: 300px; font-size: 18px; }
+        .acciones {
+            margin-top: 20px;
+        }
+        button {
+            margin: 5px;
+            padding: 8px 15px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Módulo Finanzas</h1>
+
+    <button class="btn" onclick="window.location.href='bbva.html'">BBVA México</button>
+    <button class="btn" onclick="window.location.href='mercadopago.html'">Mercado Pago</button>
+    <button class="btn" onclick="window.location.href='appcdmx.html'">App Morelos</button>
+    <button class="btn" onclick="window.location.href='bitso.html'">Bitso</button>
+    <button class="btn" onclick="window.location.href='aforemovil.html'">AforeMóvil</button>
+
+    <div class="acciones">
+        <button onclick="leerTexto('Estás en el módulo de Finanzas elige una opción para continuar')">🔊 Leer Texto</button>
+        <a href="index.html"><button>⬅ Volver</button></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

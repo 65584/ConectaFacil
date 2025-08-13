@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fdf6ee; 
+  color: #003366;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #0077cc;
+  color: white;
+  padding: 1em;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 0.2em;
+}
+
+h2, p {
+  font-size: 1.5em;
+}
+
+.modulos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+  margin: 2em 0;
+}
+
+button {
+  font-size: 1.3em;
+  padding: 1em 2em;
+  border-radius: 10px;
+  background-color: #e0e0e0; /* gris claro */
+  color: #003366;
+  width: 80%;
+  max-width: 400px;
+  cursor: pointer;
+  border: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #d6d6d6;
+}
+
+/* Marcos personalizados */
+button:nth-of-type(1) {
+  border-color: green; /* Finanzas */
+}
+
+button:nth-of-type(2) {
+  border-color: red;   /* Trámites */
+}
+
+button:nth-of-type(3) {
+  border-color: blue;  /* Redes Sociales */
+}
+
+button:nth-of-type(4) {
+  border-color: goldenrod; /* Salud y Bienestar */
+}
+
+button:nth-of-type(5) {
+  border-color: black; /* Botón de voz */
+}
+
+footer {
+  margin-top: 3em;
+  font-size: 0.9em;
+  padding: 1em;
+  background-color: #f0f0f0;
+}

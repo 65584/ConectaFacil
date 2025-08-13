@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Conécta Fácil</title>
+  <link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2196f3">
+
+</head>
+
+<body>
+  <header>
+    <h1>📱 Conécta Fácil</h1>
+    <p>Guias para resolver dudas</p>
+  </header>
+
+  <main>
+    <h2>Elige un módulo:</h2>
+    <div class="modulos">
+      <button onclick="abrirModulo('finanzas')">💰 Finanzas</button>
+      <button onclick="abrirModulo('tramites')">📋 Trámites</button>
+      <button onclick="abrirModulo('redes')">📱 Redes Sociales</button>
+      <button onclick="abrirModulo('salud')">🧬 Salud y Bienestar</button>
+    </div>
+    <button onclick="leerTexto('Bienvenido a Conécta Fácil. Elige un módulo para comenzar.')">
+      🔊 Leer en voz alta
+    </button>
+  </main>
+
+  <script src="script.js">
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./service-worker.js')
+    .then(reg => console.log('Service Worker registrado con éxito', reg))
+    .catch(err => console.log('Error al registrar el Service Worker', err));
+}
+</script>
+
+</body>
+</html>
